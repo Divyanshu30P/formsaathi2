@@ -1,0 +1,5 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run assets && npm run build",
+  "outputDirectory": "dist"
+}

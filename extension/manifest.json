@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "FormSaathi",
+  "description": "Review and fill approved fields on the current tab using local profile data.",
+  "version": "1.0.0",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "scripting"],
+  "action": { "default_title": "Review with FormSaathi" },
+  "background": { "service_worker": "background.js" },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'none'; connect-src 'self'"
+  }
+}

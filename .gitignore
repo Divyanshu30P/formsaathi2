@@ -1,0 +1,12 @@
+node_modules/
+dist/
+public/models/
+public/ort/
+test-results/
+playwright-report/
+extension-build/
+*.log
+next/
+test-probe/
+
+test-fresh/
